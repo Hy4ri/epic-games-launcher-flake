@@ -145,7 +145,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/${encodedVersion}/Linux/EpicGamesLauncher-x86_64.deb";
-    hash = "sha256-vaE49lDJE/D/EKPLHNFSt9W7P7bVTb3/rqQGRYHK+04=";
+    hash = "sha256-LnHe4d+gK9rJmrGDJptTkXm/4bo455rF4iS/Zdog8+8=";
   };
 
   nativeBuildInputs = [
